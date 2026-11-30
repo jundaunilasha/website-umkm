@@ -1,0 +1,74 @@
+[
+  {
+    "id": "kopi-tubruk-signature",
+    "nama": "Kopi Tubruk Signature",
+    "kategori": "Kopi",
+    "harga": 18000,
+    "stok": 24,
+    "isUnggulan": true,
+    "deskripsi": "Biji kopi lokal Pekalongan, aroma rempah khas."
+  },
+  {
+    "id": "cold-brew-aren",
+    "nama": "Cold Brew Aren",
+    "kategori": "Kopi",
+    "harga": 22000,
+    "stok": 4,
+    "isUnggulan": false,
+    "deskripsi": "Ekstraksi dingin 12 jam dengan gula aren."
+  },
+  {
+    "id": "es-kopi-palm-sugar",
+    "nama": "Es Kopi Palm Sugar",
+    "kategori": "Kopi",
+    "harga": 24000,
+    "stok": 15,
+    "isUnggulan": false,
+    "deskripsi": "Kopi susu dingin dengan gula aren asli."
+  },
+  {
+    "id": "matcha-latte-cream",
+    "nama": "Matcha Latte Cream",
+    "kategori": "Non-Kopi",
+    "harga": 22000,
+    "stok": 0,
+    "isUnggulan": false,
+    "deskripsi": "Teh hijau Jepang dengan susu segar creamy."
+  },
+  {
+    "id": "bundling-hemat-kopi-gula",
+    "nama": "Bundling Hemat Kopi & Gula",
+    "kategori": "Bundling",
+    "harga": 40000,
+    "stok": 10,
+    "isUnggulan": false,
+    "deskripsi": "Paket bundling spesial berisi kopi signature dan gula aren murni."
+  },
+  {
+    "id": "paket-seduh-rumahan",
+    "nama": "Paket Seduh Rumahan",
+    "kategori": "Bundling",
+    "harga": 55000,
+    "stok": 6,
+    "isUnggulan": true,
+    "deskripsi": "Paket hemat untuk kebutuhan seduh harian di rumah."
+  },
+  {
+    "id": "paket-kantor-mingguan",
+    "nama": "Paket Kantor Mingguan",
+    "kategori": "Bundling",
+    "harga": 150000,
+    "stok": 3,
+    "isUnggulan": false,
+    "deskripsi": "Paket stok kopi mingguan praktis untuk menemani produktivitas di kantor."
+  },
+  {
+    "id": "paket-tester-pelanggan-baru",
+    "nama": "Paket Tester Pelanggan Baru",
+    "kategori": "Bundling",
+    "harga": 35000,
+    "stok": 0,
+    "isUnggulan": false,
+    "deskripsi": "Paket perkenalan varian rasa Kopi Nusa khusus untuk pelanggan baru."
+  }
+]

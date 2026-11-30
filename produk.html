@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="css/style.css" />
     <link rel="icon" href="assets/images/logo_kopi_nusa_nw.webp" type="image/webp" />
     <script src="js/script.js" defer></script>
-    <script src="js/app.js" defer></script>
+    <script type="module" src="js/catalog-api.js"></script>
 </head>
 
 <body>
@@ -87,7 +87,9 @@
             <div class="section-heading">
                 <p class="eyebrow">Katalog</p>
                 <h2 id="produk-title">Produk Unggulan UMKM</h2>
-                <p id="produk-status" class="produk-status" aria-live="polite">Produk belum dimuat.</p>
+                <p id="catalog-status" class="catalog-status" aria-live="polite">Produk belum dimuat.</p>
+                <p id="produk-ringkasan">Menunggu data produk.</p>
+                <p id="produk-unggulan">Produk unggulan akan muncul setelah data dimuat.</p>
             </div>
 
             <div class="filter-bar" role="group" aria-label="Filter kategori produk">
@@ -101,7 +103,7 @@
                 <button type="button" class="filter-button" data-filter="Makanan" aria-pressed="false">Makanan</button>
             </div>
 
-            <div id="produk-grid" class="product-grid"></div>
+            <div id="produk-dinamis" class="js-product-grid"></div>
         </section>
 
         <section aria-labelledby="harga-title">

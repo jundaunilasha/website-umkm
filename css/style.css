@@ -275,7 +275,7 @@ textarea:focus-visible {
     transform: translateY(-0.4rem) rotate(-45deg);
 }
 
-button,
+button:not(.btn):not(.accordion-button):not(.nav-toggle),
 .kontak-link,
 .card-link {
     display: inline-block;
@@ -294,7 +294,7 @@ button,
     overflow-wrap: anywhere;
 }
 
-button:hover,
+button:not(.btn):not(.accordion-button):not(.nav-toggle):hover,
 .kontak-link:hover,
 .card-link:hover {
     color: var(--color-text);
@@ -933,7 +933,7 @@ fieldset[aria-invalid="true"] legend {
     }
 }
 
-.js-product-grid {
+.js-product-grid:not(.row) {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
     gap: var(--space-4);
@@ -944,6 +944,10 @@ fieldset[aria-invalid="true"] legend {
     border: 1px solid var(--color-border);
     border-radius: var(--radius-lg);
     background: var(--color-surface);
+}
+
+.js-product-card.card {
+    padding: 0;
 }
 
 .stock-badge {
@@ -980,25 +984,6 @@ fieldset[aria-invalid="true"] legend {
     color: var(--color-surface);
     font-size: 0.8125rem;
     font-weight: 700;
-}
-
-.price-normal {
-    color: var(--color-muted);
-    font-weight: 400;
-    margin-inline-end: var(--space-1);
-}
-
-.price-promo {
-    color: var(--color-accent-text);
-}
-
-.diskon-label {
-    margin-inline-start: var(--space-1);
-    padding: 0 0.4rem;
-    border-radius: var(--radius-sm);
-    background: #fee2e2;
-    color: #991b1b;
-    font-size: 0.8125rem;
 }
 
 .catalog-status {
@@ -1066,4 +1051,80 @@ fieldset[aria-invalid="true"] legend {
 .state-card-error {
     background: #fee2e2;
     color: #991b1b;
+}
+
+.btn-primary {
+    --bs-btn-bg: var(--color-primary);
+    --bs-btn-border-color: var(--color-primary);
+    --bs-btn-hover-bg: var(--color-primary-strong);
+    --bs-btn-hover-border-color: var(--color-primary-strong);
+    --bs-btn-active-bg: var(--color-primary-strong);
+    --bs-btn-active-border-color: var(--color-primary-strong);
+    --bs-btn-focus-shadow-rgb: 29, 78, 216;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.btn-outline-secondary {
+    --bs-btn-color: var(--color-primary);
+    --bs-btn-border-color: var(--color-primary);
+    --bs-btn-hover-bg: var(--color-primary);
+    --bs-btn-hover-border-color: var(--color-primary);
+    --bs-btn-hover-color: var(--color-surface);
+    --bs-btn-active-bg: var(--color-primary-strong);
+    --bs-btn-active-border-color: var(--color-primary-strong);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.product-card {
+    border-color: var(--color-border);
+    border-radius: var(--radius-md);
+}
+
+.accordion-item {
+    border-color: var(--color-border);
+}
+
+.accordion-button {
+    color: var(--color-primary-strong);
+    font-weight: 700;
+}
+
+.accordion-button:not(.collapsed) {
+    color: var(--color-primary-strong);
+    background-color: #fff1d6;
+    box-shadow: inset 0 -1px 0 var(--color-border);
+}
+
+.accordion-button:focus-visible,
+.btn:focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 3px;
+}
+
+:root {
+    --bs-border-color: var(--color-border);
+    --bs-body-color: var(--color-text);
+    --bs-body-bg: var(--color-surface-soft);
+}
+
+.page.container {
+    max-width: var(--page-max);
+}
+
+.table {
+    --bs-table-bg: var(--color-surface);
+    --bs-table-color: var(--color-text);
+    --bs-table-border-color: var(--color-border-strong);
+}
+
+.table>thead>tr>th {
+    --bs-table-bg: var(--color-primary);
+    --bs-table-color: var(--color-surface);
+}
+
+.text-bg-brand {
+    color: var(--color-surface) !important;
+    background-color: var(--color-accent-text) !important;
 }
